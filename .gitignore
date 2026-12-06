@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+test_images/
+output_masks/
+*.xlsx
